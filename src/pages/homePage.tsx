@@ -51,10 +51,12 @@ export default function HomePage() {
 
           {/* RIGHT SIDE (IMAGE) */}
           <div className="relative w-full max-w-[300px] md:max-w-[400px] h-[300px] md:h-[500px]">
-            <img
+            <Image
               src={item.url}
               alt={item.name}
-              className="absolute inset-0 w-full h-full object-contain"
+              fill
+              priority
+              className="object-contain transition-transform duration-700 ease-in-out"
             />
           </div>
         </div>
