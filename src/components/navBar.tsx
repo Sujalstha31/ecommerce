@@ -3,17 +3,10 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Search, ShoppingBag, User } from "lucide-react";
+import { navItems } from "../aileLaiApi/list";
 
 export default function Header() {
   const pathname = usePathname(); // get current URL path
-
-  const navItems = [
-    { name: "HOME", path: "/home" },
-    { name: "SERVICES", path: "/services" },
-    { name: "PRODUCTS", path: "/products" },
-    { name: "ABOUT US", path: "/about" },
-    { name: "CONTACT", path: "/contact" },
-  ];
 
   return (
     <header className="w-full bg-transparent py-4">
